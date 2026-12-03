@@ -1,7 +1,6 @@
 from collections import defaultdict
 import heapq
 import sys
-import os
 
 if len(sys.argv) < 3:
     sys.exit("Usage: python3 day1.py <input_file> <part>\nExample: python day1.py example-input 1")
