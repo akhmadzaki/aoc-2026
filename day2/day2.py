@@ -2,7 +2,7 @@ from collections import defaultdict
 import sys
 
 if len(sys.argv) < 3:
-    sys.exit("Usage: python3 day2.py <input_file> <part>\nExample: python day2.py example-input 1")
+    sys.exit("Usage: python3 day2.py <input_file> <part>\n\nExample: python3 day2.py example-input 1")
 
 def part1():
     waypoint = {"r": 0, "o": 1, "y": 2, "g": 3, "b":4, "v": 5}

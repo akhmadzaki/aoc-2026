@@ -3,7 +3,7 @@ import heapq
 import sys
 
 if len(sys.argv) < 3:
-    sys.exit("Usage: python3 day1.py <input_file> <part>\nExample: python day1.py example-input 1")
+    sys.exit("Usage: python3 day1.py <input_file> <part>\n\nExample: python3 day1.py example-input 1")
 
 def part1():
     with open(sys.argv[1], "r") as f:
